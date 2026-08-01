@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Siri!</title>
+
+  <!-- This script pulls in Tailwind CSS for styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- These are for the animations and photo gallery -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/css/lightgallery.min.css" />
+
+  <!-- Google Fonts for the Anime look -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Link to your new external CSS file -->
+  <link rel="stylesheet" href="style.css">
+  <!-- IMPORTANT: Replace with a real image link after you upload it -->
+  <meta property="og:image" content="https://placehold.co/1200x630/87CEEB/FFFFFF?text=A+Surprise+For+[Name]">
+</head>
+<body>
+<!-- Canvas for the falling cherry blossoms -->
+<canvas id="sakura-canvas"></canvas>
+
+<!-- Section 1: Hero Welcome -->
+<header class="hero-section h-screen relative flex items-center justify-center overflow-hidden">
+  <div class="absolute inset-0"></div>
+
+  <div class="hero-content text-center z-10 p-4" data-aos="fade-in" data-aos-duration="1500">
+    <h1 class="text-5xl md:text-7xl font-anime drop-shadow-lg">Happy Birthday, Siri!</h1>
+    <p class="mt-4 text-xl font-semibold">Celebrating a wonderful journey of..</p>
+    <div id="countdown" class="mt-6 text-2xl font-semibold tracking-widest leading-relaxed"></div>
+  </div>
+</header>
+
+<!-- Main Content -->
+<main class="container mx-auto p-6 md:p-12">
+
+  <!-- Section 2: A Letter For You -->
+  <section class="my-16 md:my-24 max-w-3xl mx-auto text-center" data-aos="fade-up">
+<h2 class="text-4xl md:text-5xl font-anime text-center mb-12" data-aos="fade-up">A Special Message For You</h2>
+    <div class="text-left text-lg leading-relaxed space-y-4 bg-white p-8 rounded-lg shadow-lg">
+      <!-- TODO: Write your personal letter here -->
+      <p>Hey Siri,</p>
+      <p>Wish you the happiest birthday, my love! I hope this year brings you all the happiness you truly deserve and turns all your little dreams into reality. Thank you for being such a loyal, understanding, caring, and beautiful person. The way you understand me, support me in everything, and motivate me whenever I feel low is genuinely a blessing in my life. You make me feel loved, heard, and cared for in a way that means more to me than I can explain.
+      </p>
+      <p>
+I know you are a little sensitive, and that's one of the things I love about you because it shows how pure and genuine your heart is. Having you beside me makes even ordinary days feel special. You are not just my girlfriend, you are my comfort, my biggest supporter, my happiness, and one of the most beautiful parts of my life. I may not always express it perfectly, but I love you so much, and I'm truly grateful for every little thing you do for me.</p>
+<p>
+No matter where life takes us, I just want to see you happy, growing, achieving everything you dream of, and always having that beautiful smile on your face. I'll always be there to support you, motivate you, annoy you, and love you through everything. I feel so lucky to have someone like you in my life. Happy Birthday once again, my girl. You deserve all the love and happiness in the world.
+</p>
+      <p class="text-right mt-8">
+        Regards<br>
+        <span class="font-anime text-sakura text-lg">- Sai</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Section 3: The Timeline -->
+  <section class="my-16 md:my-24">
+    <h2 class="text-4xl md:text-5xl font-anime text-center mb-12" data-aos="fade-up">Our Story Arc</h2>
+    <div class="space-y-16">
+      <!-- Timeline Item 1 -->
+      <div class="flex flex-col md:flex-row items-center gap-8" data-aos="fade-right">
+        <!-- TODO: Replace with your photo -->
+        <img src="img/img1.JPG" alt="Add photo 1" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
+        <div class="text-center md:text-left">
+          <!-- TODO: Customize the date and story -->
+          <h3 class="text-2xl font-anime text-sai ">2021</h3>
+          <p class="mt-2 text-lg">The year our story began. ❤️<br>
+        New beginnings, endless butterflies, and a love that made every moment feel magical.</p>
+            <br>
+        </div>
+      </div>
+      <!-- Timeline Item 2 -->
+      <div class="flex flex-col md:flex-row-reverse items-center gap-8" data-aos="fade-left">
+        <!-- TODO: Replace with your photo -->
+        <img src="img/img2.JPG" alt="Add photo 2" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
+        <div class="text-center md:text-right">
+          <!-- TODO: Customize the date and story -->
+          <h3 class="text-2xl font-anime text-sai">2022</h3>
+          <p class="mt-2 text-lg">I loved you, but I wasn't mature enough to always show it the right way.<br>
+I made mistakes, yet you never stopped believing in us.</p>
+         <br>
+        </div>
+      </div>
+      <!-- Timeline Item 3 (NEW) -->
+      <div class="flex flex-col md:flex-row items-center gap-8" data-aos="fade-right">
+        <img src="img/img3.JPG" alt="Add photo 3" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
+        <div class="text-center md:text-left">
+          <h3 class="text-2xl font-anime text-sai">2023</h3>
+          <p class="mt-2 text-lg">We fought more than we wanted to...<br>
+But somehow, love always found its way back, and we kept making beautiful memories together.</p>
+         <br>
+        </div>
+      </div>
+      <!-- Timeline Item 4 (NEW) -->
+      <div class="flex flex-col md:flex-row-reverse items-center gap-8" data-aos="fade-left">
+        <!-- TODO: Replace with your photo -->
+        <img src="img/img4.JPG" alt="Add photo 2" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
+        <div class="text-center md:text-right">
+          <!-- TODO: Customize the date and story -->
+          <h3 class="text-2xl font-anime text-sai">2024</h3>
+          <p class="mt-2 text-lg">This was the year I truly started changing.<br>
+          Little by little, I worked on myself—because you deserved the best version of me.</p>
+         <br>
+        </div>
+        </div>
+      <div class="flex flex-col md:flex-row items-center gap-8" data-aos="fade-right">
+        <img src="img/img5.JPG" alt="Add photo 3" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
+        <div class="text-center md:text-left">
+          <h3 class="text-2xl font-anime text-sai">2025</h3>
+          <p class="mt-2 text-lg">I achieved things I once only dreamed of, and you were behind every single step.<br>
+Your love, care, and support made me realize just how precious you are. I fell in love with you even more.</p>
+         <br>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row-reverse items-center gap-8" data-aos="fade-left">
+        <!-- TODO: Replace with your photo -->
+        <img src="img/img6.JPG" alt="Add photo 2" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
+        <div class="text-center md:text-right">
+          <!-- TODO: Customize the date and story -->
+          <h3 class="text-2xl font-anime text-sai">2026</h3>
+          <p class="mt-2 text-lg">Five years. Our proudest chapter yet. 🤍 <br>
+I promise to keep growing, keep choosing you, and keep proving through my actions that you'll always be my priority.<br>
+
+I love you. Yesterday, today, and every tomorrow. ❤️</p>
+         <br>
+        </div>
+        </div>
+    </div>
+  </section>
+
+ 
+
+  
+
+    <!-- Section 6: Finale -->
+    <section class="my-16 md:my-24" data-aos="fade-up">
+        <h2 class="text-4xl md:text-5xl font-anime text-center mb-4">Once Again, Happy Birthday Siri!</h2>
+        <div class="max-w-4xl mx-auto rounded-lg shadow-2xl overflow-hidden bg-navy">
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-navy text-white p-8 text-center">
+  <p>Enjoy your day to the fullest.</p>
+  <p class="text-sm opacity-70 mt-2">Hope you liked it...</p>
+</footer>
+
+<!-- These scripts are for the animations and photo gallery -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/lightgallery.min.js"></script>
+
+<!-- Link to your new external JavaScript file -->
+<script src="script.js"></script>
+</body>
+</html>
